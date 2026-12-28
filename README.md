@@ -25,10 +25,6 @@ Final-year **B.Sc. Data Science & Artificial Intelligence** student at SDBI, Mum
 
 ---
 
-### Currently building
-
-**YaarAI** — a Hinglish-first AI study companion with voice and memory that carries across sessions. Still in development, so there is no repo to click yet; it goes up when there is something worth running.
-
 ---
 
 ### Toolbox
