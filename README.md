@@ -18,12 +18,38 @@ Final-year **B.Sc. Data Science & Artificial Intelligence** student at SDBI, Mum
 | --- | --- | --- |
 | [**Global Supply Chain Risk Engine**](https://github.com/HardikMishra15/Global-Supply-Chain-Risk-Engine) | Random Forest that predicts shipment delays (~91% accuracy on a synthetic dataset, disclosed in the repo) and writes a HIGH RISK alert CSV an operations team could work from | Python, scikit-learn, pandas |
 | [**Employee Leave Approval Agent**](https://github.com/HardikMishra15/leave-approval-agent) | LangGraph workflow that retrieves clauses from a leave-policy PDF, validates each request in code, and returns APPROVED / REJECTED / PENDING_REVIEW with reasons. The model explains, the rules decide | Python, LangGraph, RAG |
+| [**Course Enquiry Agent**](https://github.com/HardikMishra15/course-enquiry-agent) | One LangChain agent with three tools over a 20-course catalogue: look up a course, list a category, recommend within a fee and level. Says plainly when a course does not exist instead of inventing one | Python, LangChain, Gemini |
 | [**Sensor Anomaly Detection**](https://github.com/HardikMishra15/sensor-anomaly-detection) | Two detectors side by side on a simulated instrument stream: a sliding-window z-score built from scratch and an Isolation Forest, compared on precision / recall / F1 | Python, scikit-learn |
 | [**Automated E-Commerce Price Monitor**](https://github.com/HardikMishra15/Automated-E-Commerce-Price-Monitor) | Scrape, clean, load into SQLite, then flag day-over-day price drops of 5% or more | Python, BeautifulSoup, SQLite |
 | [**StreamVault**](https://github.com/HardikMishra15/StreamVault) | Streamlit recommender: TF-IDF over genres and descriptions, cosine similarity, top 6 matches | Python, Streamlit, scikit-learn |
 | [**Karighar**](https://github.com/HardikMishra15/Karighar-) | Home-services marketplace prototype for a product development project. Live app: [usekarighar.lovable.app](https://usekarighar.lovable.app) | React, TypeScript, Supabase |
 
 ---
+
+### Achievements, and where to check them
+
+**Runs you can reproduce.** Each repo ships its checks and the output they produce, so none of this needs to be taken on trust:
+
+| Repo | What was run | Result |
+| --- | --- | --- |
+| [leave-approval-agent](https://github.com/HardikMishra15/leave-approval-agent) | `python run_tests.py` in a clean clone, no API key | 10/10 checks pass, including the two where the honest answer is that the policy does not cover it |
+| [course-enquiry-agent](https://github.com/HardikMishra15/course-enquiry-agent) | `python check_tools.py`, six questions against the tools | all six answered from the catalogue, and C999 correctly returns "no matching record" |
+| [sensor-anomaly-detection](https://github.com/HardikMishra15/sensor-anomaly-detection) | both detectors on the same simulated stream | z-score 43% precision / 21% recall, Isolation Forest 68% / 67%, combined 57% / 77% |
+
+**Certifications.** Each one links to its verification page:
+
+| Certificate | Issuer | Issued |
+| --- | --- | --- |
+| [CS205: Building with Artificial Intelligence](https://learn.saylor.org/pluginfile.php/1/tool_certificate/issues/1775640077/8999478657HM.pdf) | Saylor Academy | Apr 2026 |
+| [Python 101 for Data Science](https://courses.cognitiveclass.ai/certificates/36bdbfe64f624ea1a278954d075f6aa6) | IBM Cognitive Class | 2026 |
+| [The Complete Tableau BI Masterclass 2025](https://www.udemy.com/certificate/UC-53ef33b5-54f5-4d4e-b578-97646c413c7b/) | Udemy | Mar 2026 |
+| [ChatGPT for Data Engineers](https://www.udemy.com/certificate/UC-d6b429a8-c304-49b8-9673-7dc22db6b64a/) | Udemy | Mar 2026 |
+| [AI Tools Workshop](https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd0997811137) | CertX | 2026 |
+| [Deloitte Australia: Data Analytics Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_68f08d2f8e6452188890b82c_1760948754599_completion_certificate.pdf) | Forage | 2026 |
+
+**Data work outside coursework.** Within a 50-person volunteer team, cleaned and standardised more than 10,000 raw records that arrived from multiple contributors, and built dashboards showing where donations were coming from and which events drew the most attention.
+
+**Coursework.** [ml-coursework](https://github.com/HardikMishra15/ml-coursework) holds five notebooks from my degree: linear regression, logistic regression, decision trees and k-means clustering.
 
 ---
 
@@ -37,6 +63,10 @@ Final-year **B.Sc. Data Science & Artificial Intelligence** student at SDBI, Mum
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=HardikMishra15&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HardikMishra15&theme=tokyonight" alt="top languages by repo" />
 </p>
 
 <p align="center">
